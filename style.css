@@ -1,0 +1,189 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", "sans-serif";
+}
+
+body {
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0 1rem;
+}
+
+.todo-list {
+    background-color: #fff;
+    padding: 2rem;
+    margin: 8rem;
+    border: 2px solid black;
+    border-radius: 1rem;
+    width: 32%;
+}
+
+.heading {
+    text-align: center;
+}
+
+.text-container {
+    width: 100%;
+    border: 2px solid #2a5298;
+    height: 45px;
+    border-radius: 5px;
+    margin: 1rem 0;
+}
+
+.add-button {
+    color: #fff;
+    background-color: #2a5298;
+    width: 52px;
+    height: 32px;
+    float: right;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+}
+
+.input {
+    width: 77%;
+    height: 92%;
+    border: none;
+    outline: none;
+    margin: 0 2px 0 10px;
+    font-size: large;
+}
+
+.bottom {
+    margin: 2rem;
+}
+
+.button2 {
+    border: none;
+    color: rgba(0, 0, 0, 0.5);
+    background-color: #fff;
+}
+
+.button3 {
+    border: none;
+    color: rgba(0, 0, 0, 0.5);
+    background-color: #fff;
+    float: right;
+}
+
+.checkbox {
+    height: 20px;
+    width: 20px;
+}
+
+.tasks {
+    font-size: large;
+    font-weight: 400;
+    margin-left: 12px;
+}
+
+.task-item {
+    margin-top: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .todo-list {
+        width: 50%;
+        margin: 4rem 0;
+        padding: 1.5rem;
+    }
+
+    .input {
+        width: 70%;
+        font-size: medium;
+    }
+
+    .add-button {
+        width: 48px;
+        height: 28px;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .checkbox {
+        height: 18px;
+        width: 18px;
+    }
+
+    .tasks {
+        font-size: medium;
+    }
+}
+
+@media (max-width: 480px) {
+    .todo-list {
+        width: 80%;
+        margin: 2rem 0;
+        padding: 1rem;
+    }
+
+    .input {
+        width: 65%;
+        font-size: small;
+    }
+
+    .add-button {
+        width: 44px;
+        height: 24px;
+    }
+
+    .heading {
+        font-size: 1.2rem;
+    }
+
+    .task-item {
+        margin-top: 8px;
+    }
+
+    .checkbox {
+        height: 16px;
+        width: 16px;
+    }
+
+    .tasks {
+        font-size: small;
+    }
+}
+
+@media (max-width: 360px) {
+    .todo-list {
+        width: 90%;
+        margin: 1rem 0;
+        padding: 0.5rem;
+    }
+
+    .input {
+        width: 60%;
+        font-size: small;
+    }
+
+    .add-button {
+        width: 40px;
+        height: 22px;
+    }
+
+    .heading {
+        font-size: 1rem;
+    }
+
+    .checkbox {
+        height: 14px;
+        width: 14px;
+    }
+
+    .tasks {
+        font-size: small;
+    }
+}
